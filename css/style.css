@@ -116,6 +116,7 @@ img {
   .ex{
     width:200px; height:40px; font-size:18px;
   }
+  .buttons{width:350px;}
   .buttons>button{
     font-size:18px; bottom:40px; width:100px; height:100px;
   }
