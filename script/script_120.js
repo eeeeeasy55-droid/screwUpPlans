@@ -63,9 +63,9 @@ const countDown = () => {
 
     if (gameScore >= 61){
       resultText = "축하합니다.<br>카미카제 계획을 완벽히 뒤집었습니다.";
-    }else if(gampScore >= 41){
+    }else if(gameScore >= 41){
       resultText = "유일형을 도와<br>카미카제 계획을 미국에 알렸습니다.";
-    }else if(gampScore >= 21){
+    }else if(gameScore >= 21){
       resultText = "유일형이 카미카제를 막는 동안<br>황만용과 함께 유일제약을 일궜습니다.";
     }else if (gameScore >=1){
       resultText = "당신은 마약성 진통제를 전달하는<br>야스오를 막았습니다.";
