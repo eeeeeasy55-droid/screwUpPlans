@@ -74,7 +74,7 @@ const countDown = () => {
     } else if (gameScore >= -10){
       resultText = "당신은 카미카제 계획을 도왔습니다.<br>그것이 실수인지, 의도인지는 중요하지 않습니다.";
     } else if (gameScore >= -20){
-      resultText = "곤도에게서<br>'야스오가 네놈만큼만 됐다면'<br>이라는 말을 들었습니다."
+      resultText = "곤도에게서<br>'야스오가 네 놈 정도만 됐어도'<br>이라는 말을 들었습니다."
     } else {
       resultText = "보아라, 대일본제국의 영광을 위하여.<br>신의 바람을 일으켜라.";
     }
