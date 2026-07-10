@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>그들의 계획 방해하기</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <section class="inst_bg">
+    <h1>카미카제, 함께 막으시겠습니까?</h1>
+    <div class="buttonAll">
+      <button class="ex">게임 설명 보기</button>
+      <div class="buttons">
+        <button class="sec30">30초</button>
+        <button class="sec60">60초</button>
+        <button class="sec120">120초</button>
+      </div>
+    </div>
+  </section>
+  <section class="exSec">
+    <h3>게임 설명</h3>
+    <p>이 게임은 곤도와 야스오를 때려<br>카미카제 계획을 무너뜨리는 게임입니다.</p>
+    <h3>타겟 설명</h3>
+    <ul class="target">
+      <li>곤도 히데오: 타격 시 2점을 얻습니다.</li>
+      <li>곤도 야스오: 타격 시 1점을 얻습니다.</li>
+      <li>유일형: 타격 시 2점을 잃습니다.</li>
+      <li>황만용: 타격 시 1점을 잃습니다.</li>
+      <li>소년병: 등장 확률이 낮으며 타격 시 5점을 잃습니다.</li>
+    </ul>
+    <h3>레벨별 엔딩 문구</h3>
+    <p class="changeEx">30초, 60초, 120초 각 엔딩 문구가 존재합니다.<br>각 레벨 별로 점수 달성 시 달라지는 엔딩 문구를 즐겨 보세요!</p>
+    <p class="change">엔딩 문구 변화 기점</p>
+    <ul>
+      <li>30초 / -10점 이하, -10점, 0점, 1점, 15점</li>
+      <li>60초 / -10점 이하, -10점, 0점, 1점, 11점, 21점</li>
+      <li>120초 / -20점 이하, -20점, -10점, 0점, 1점, 21점, 41점, 61점</li>
+    </ul>
+    <button class="exClose">닫기</button>
+  </section>
+  <script src="./script/script_index.js"></script>
+</body>
+</html>
